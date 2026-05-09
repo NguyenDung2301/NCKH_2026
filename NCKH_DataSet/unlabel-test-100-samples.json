@@ -1,0 +1,702 @@
+[
+  {
+    "id": 322,
+    "src": "У тебя это займет всего минуту.",
+    "tgt": "It'll only take a minute of your time.",
+    "hyp": "It'll only take you a minute.",
+    "task": "MT"
+  },
+  {
+    "id": 1760,
+    "src": "As was suggested at an earlier point , the most obvious use to which the historian might put the undoubted rise in suits at law in Tudor and Stuart England is as evidence of the general <define> affectionlessness </define> of human relationships at that time .",
+    "tgt": "The quality, state, or condition of being affectionless.",
+    "hyp": "Lack of affection.",
+    "task": "DM"
+  },
+  {
+    "id": 2443,
+    "src": "Young adult rats were chemically <define> sympathectomized </define> or treated with Vasoactive Intestinal Peptide or Vasoactive Intestinal Peptide 10 - 28 , a receptor antagonist .",
+    "tgt": "(transitive) To perform sympathectomy upon",
+    "hyp": "(transitive) To treat with sympathectomy.",
+    "task": "DM"
+  },
+  {
+    "id": 209,
+    "src": "You've got to be kidding me.",
+    "tgt": "You gotta be freaking kidding me.",
+    "hyp": "You've got to be kidding me, by the way.",
+    "task": "PG"
+  },
+  {
+    "id": 354,
+    "src": "Бывает ли так, что ты жалеешь, что не можешь ещё раз пережить что-то, как в первый раз?",
+    "tgt": "Do you ever wish you could experience something 'for the first time' again?",
+    "hyp": "Is it like you're sorry you can't live through something like the first time?",
+    "task": "MT"
+  },
+  {
+    "id": 1939,
+    "src": "Holy mother of Jesus.",
+    "tgt": "Oh, sweet Mother of Christ.",
+    "hyp": "For God's sake, Jesus Christ.",
+    "task": "PG"
+  },
+  {
+    "id": 1816,
+    "src": "I am supporting you.",
+    "tgt": "I give you support.",
+    "hyp": "I'm your supporter.",
+    "task": "PG"
+  },
+  {
+    "id": 2662,
+    "src": "<define> maledictology </define> * the study of obscene or abusive language",
+    "tgt": "The scientific study of insults and curses.",
+    "hyp": "(uncountable) The study of obscene or abusive language.",
+    "task": "DM"
+  },
+  {
+    "id": 307,
+    "src": "I translated a paper on them last year . Take <define> uranophobia </define> , for instance , which is a fear of heaven . \" \" Oh , a fear of heaven ! \" She clapped her hands together .",
+    "tgt": "(rare) Fear of heaven.",
+    "hyp": "(psychology) A fear of the afterlife.",
+    "task": "DM"
+  },
+  {
+    "id": 2673,
+    "src": "In addition , a more <define> pluralist </define> system in a large diverse democracy should foster aggregation , compromise , and tolerance .",
+    "tgt": "Of, or related to pluralism.",
+    "hyp": "Of or pertaining to pluralism.",
+    "task": "DM"
+  },
+  {
+    "id": 1040,
+    "src": "The tremendous tragedy in which he had been involved – it was evident he was a fugitive from Weybridge - had driven him to the very <define> verge </define> of his reason .",
+    "tgt": "(figuratively) An extreme limit beyond which something specific will happen.",
+    "hyp": "(figuratively) The edge of something.",
+    "task": "DM"
+  },
+  {
+    "id": 369,
+    "src": "Это не так сложно.",
+    "tgt": "This isn't so difficult.",
+    "hyp": "It's not that hard.",
+    "task": "MT"
+  },
+  {
+    "id": 927,
+    "src": "Она живёт в Мухосранске.",
+    "tgt": "She lives in Bumfuck.",
+    "hyp": "She lives in Muhosransk.",
+    "task": "MT"
+  },
+  {
+    "id": 2695,
+    "src": "Сколько у тебя ушло на это времени?",
+    "tgt": "How much time did it take you to do that?",
+    "hyp": "How long have you been away from this time?",
+    "task": "MT"
+  },
+  {
+    "id": 581,
+    "src": "<define> Checkout chicks </define> are hassled into letting their family pass through the register without paying .",
+    "tgt": "(chiefly, Australia, NZ, informal) A supermarket cashier.",
+    "hyp": "(informal) A checkout clerk.",
+    "task": "DM"
+  },
+  {
+    "id": 2056,
+    "src": "Ты бы на моём месте то же самое сделал.",
+    "tgt": "You would've done the same if you were me.",
+    "hyp": "You'd do the same thing in my place.",
+    "task": "MT"
+  },
+  {
+    "id": 2775,
+    "src": "Сколько у вас времени?",
+    "tgt": "How long do you have?",
+    "hyp": "How much time do you have?",
+    "task": "MT"
+  },
+  {
+    "id": 375,
+    "src": "Я ещё не совсем решил.",
+    "tgt": "I haven't quite decided.",
+    "hyp": "I haven't decided at all yet.",
+    "task": "MT"
+  },
+  {
+    "id": 1097,
+    "src": "After the glue sets , <define> untape </define> the sides from the drawers . Once you are sure all the drawer supports are positioned correctly , nail them in place using 1/2 - inch - long brads .",
+    "tgt": "(transitive) To detach the adhesive tape from.",
+    "hyp": "(transitive) To remove a piece of tape from.",
+    "task": "DM"
+  },
+  {
+    "id": 1876,
+    "src": "Я не специалист.",
+    "tgt": "I'm no expert.",
+    "hyp": "I'm not a specialist.",
+    "task": "MT"
+  },
+  {
+    "id": 1511,
+    "src": "Since the mid-1980s , when Indonesia first began to clear its <define> bountiful </define> forests on an industrial scale in favour of lucrative palm - oil plantations , “ haze ” has become an almost annual occurrence in South - East Asia .",
+    "tgt": "Having a quantity or amount that is generous or plentiful; ample.",
+    "hyp": "(figuratively) Having a great deal to offer.",
+    "task": "DM"
+  },
+  {
+    "id": 700,
+    "src": "What are you looking for, dad?",
+    "tgt": "What do you want, Dad?",
+    "hyp": "What are you looking for, Pop?",
+    "task": "PG"
+  },
+  {
+    "id": 1696,
+    "src": "The Local Government Engineering Bureau ( LGEB ) has built 2 killas as shelter for <define> cattlehead </define> .",
+    "tgt": "(Indian English) head of cattle; a neat, a beef, a single bovine",
+    "hyp": "(Australia, New Zealand, South Africa) A herd of cattle.",
+    "task": "DM"
+  },
+  {
+    "id": 935,
+    "src": "I know nothing else.",
+    "tgt": "That's all I really know.",
+    "hyp": "That's all I know.",
+    "task": "PG"
+  },
+  {
+    "id": 2333,
+    "src": "Я собираюсь выкупать собаку.",
+    "tgt": "I'm going to give the dog a bath.",
+    "hyp": "I'm going to buy a dog.",
+    "task": "MT"
+  },
+  {
+    "id": 2074,
+    "src": "Мне нравится, как вы произносите моё имя.",
+    "tgt": "I love the way you say my name.",
+    "hyp": "I like how you pronounce my name.",
+    "task": "MT"
+  },
+  {
+    "id": 737,
+    "src": "Мать готовит обед.",
+    "tgt": "Mother is preparing lunch.",
+    "hyp": "My mother cooks lunch.",
+    "task": "MT"
+  },
+  {
+    "id": 1280,
+    "src": "I knew I shouldn't have.",
+    "tgt": "I shouldna have done so.",
+    "hyp": "I knew I shouldn't've done that.",
+    "task": "PG"
+  },
+  {
+    "id": 550,
+    "src": "Now , by the strength and fury of Hercules -- To whom in stature , might , and <define> goodlihead </define> Most like thou art I pray thee , have in mind Him , and resolve to match his deeds with thine .",
+    "tgt": "(archaic, poetic) Goodly appearance or looks; beauty.",
+    "hyp": "(archaic) The head.",
+    "task": "DM"
+  },
+  {
+    "id": 2637,
+    "src": "If the tax planner <define> overdefers </define> expenses into a later year , the taxpayer may be in an AMT position in that year since the regular tax will be significantly impacted by the additional deductions .",
+    "tgt": "To defer a larger amount than one should.",
+    "hyp": "(transitive) To defer (an expenditure) until a later time.",
+    "task": "DM"
+  },
+  {
+    "id": 1173,
+    "src": "He 's been <define> gunning </define> for you ever since you embarrassed him at the party .",
+    "tgt": "To seek to attack someone; to take aim at someone; used with for.",
+    "hyp": "(slang, intransitive) To have a strong desire for something.",
+    "task": "DM"
+  },
+  {
+    "id": 1013,
+    "src": "Сегодня нам придется спать на улице.",
+    "tgt": "Today, we have to sleep outdoors.",
+    "hyp": "We're gonna have to sleep on the street tonight.",
+    "task": "MT"
+  },
+  {
+    "id": 1139,
+    "src": "Beset with <define> plainful </define> gusts , within ye hear No sound so loud as when on curtain'd bier The death - watch tick is stilled .",
+    "tgt": "(archaic) Full of lamentation.",
+    "hyp": "(obsolete) Plainly.",
+    "task": "DM"
+  },
+  {
+    "id": 2933,
+    "src": "But I think we need to <define> optionalize </define> contingencies .",
+    "tgt": "To make optional; to add as an option, permit to be optionally omitted, or provide various options for implementing.",
+    "hyp": "(transitive) To make optional.",
+    "task": "DM"
+  },
+  {
+    "id": 1980,
+    "src": "Я закрыл дверь, но не запер её.",
+    "tgt": "I shut the door, but I haven't locked it.",
+    "hyp": "I closed the door, but I didn't close it.",
+    "task": "MT"
+  },
+  {
+    "id": 2720,
+    "src": "The English and French Governments had , on the 6th January , 1882 , given to the Khedive an assurance of their support in an “ <define> identic </define> declaration , ” since known as the “ dual note , ”   [ … ]",
+    "tgt": "(diplomacy, obsolete) Precisely agreeing in sentiment or opinion and form or manner of expression; applied to concerted action or language used by two or more governments in treating with another government.",
+    "hyp": "(obsolete) Of or pertaining to the same thing.",
+    "task": "DM"
+  },
+  {
+    "id": 1679,
+    "src": "Для меня Бостон холодный город, не то что Чикаго.",
+    "tgt": "Boston is cold for me, unlike Chicago.",
+    "hyp": "For me Boston is a cold city, not Chicago.",
+    "task": "MT"
+  },
+  {
+    "id": 383,
+    "src": "Давайте не будем спешить.",
+    "tgt": "Let's take our time.",
+    "hyp": "Let's not rush.",
+    "task": "MT"
+  },
+  {
+    "id": 964,
+    "src": "Том с вами?",
+    "tgt": "Is Tom with you?",
+    "hyp": "Tom with you?",
+    "task": "MT"
+  },
+  {
+    "id": 1070,
+    "src": "As we Christians serve our Lord and Master in this world , we are living and working behind <define> enemy lines </define> .",
+    "tgt": "(military, also figuratively, usually, in the plural) The boundary of the territory controlled by the enemy.",
+    "hyp": "(figuratively) The front line of an armed conflict.",
+    "task": "DM"
+  },
+  {
+    "id": 811,
+    "src": "Son , now that you have reached <define> adulthood </define> , you are in the time of your life during which you are expected to take responsibility for your actions and for your well - being .",
+    "tgt": "The state or condition of a human being once it has reached physical maturity, and is presumed to have reached a state of psychological maturity, to wit: once it has become an adult.",
+    "hyp": "(uncountable) The state of being an adult.",
+    "task": "DM"
+  },
+  {
+    "id": 2575,
+    "src": "<define> locality </define> of trial",
+    "tgt": "Limitation to a county, district, or place.",
+    "hyp": "(countable) The place where a trial is held.",
+    "task": "DM"
+  },
+  {
+    "id": 1789,
+    "src": "... this need to recover earlier modes of journeying emerges differently from the works of the dominant French - language travel writers - and this can be seen in particular in contributions to their 1992 manifesto , Pour une littérature voyageuse , which are marked by a sense of self- investiture as well as by attempts to elaborate aristocratic modes of travel in which the individual sensibility of a sovereign self eclipses the effects of   tourism and mass travel ; there is a search for micro- deserts of untainted otherness open to the solitary traveller alone , a sense of what Jean - Didier Urbain calls the ' <define> agoraphilia </define> ' that privileges distant journeys to the detriment of travels closer to hand .",
+    "tgt": "The love of the exotic and new.",
+    "hyp": "(uncountable) A love of travel.",
+    "task": "DM"
+  },
+  {
+    "id": 2336,
+    "src": "to <define> overwander </define> the seas",
+    "tgt": "(transitive, poetic) To wander or travel over.",
+    "hyp": "(transitive) To wander over.",
+    "task": "DM"
+  },
+  {
+    "id": 2887,
+    "src": "[ A]s he passes the mouth of a narrow alley two men step out quickly . One of them <define> saps </define> Marlowe expertly — they drag him out of sight .",
+    "tgt": "(transitive, slang) To strike with a sap (with a blackjack).",
+    "hyp": "(transitive, obsolete) To kidnap.",
+    "task": "DM"
+  },
+  {
+    "id": 1928,
+    "src": "But, everybody's a liar.",
+    "tgt": "Everyone tells lies.",
+    "hyp": "But everyone's a liar altogether.",
+    "task": "PG"
+  },
+  {
+    "id": 367,
+    "src": "Это ведь не против закона.",
+    "tgt": "That isn't against the law, is it?",
+    "hyp": "This is not against the law.",
+    "task": "MT"
+  },
+  {
+    "id": 2881,
+    "src": "С тех пор я ничего о нем не слышал. Интересно, чем он сейчас занимается.",
+    "tgt": "I haven't heard anything from him since then. I wonder what in the world he's doing.",
+    "hyp": "I haven't heard anything about him since then. It's interesting what he's been doing right now.",
+    "task": "MT"
+  },
+  {
+    "id": 584,
+    "src": "Я должен их увидеть.",
+    "tgt": "I've got to see them.",
+    "hyp": "I need to see them.",
+    "task": "MT"
+  },
+  {
+    "id": 987,
+    "src": "Parentheticals , or actor / character directions , or “ <define> wrylies </define> , ” are those little descriptions that sometimes appear after a character ’s name , in dialogue blocks , to spell out tone , intent or action .",
+    "tgt": "A parenthetical direction in a screenplay, especially in an instance of overuse.",
+    "hyp": "(film, television) A short description of a character's facial expression or manner of speaking.",
+    "task": "DM"
+  },
+  {
+    "id": 549,
+    "src": "Did you see him?",
+    "tgt": "You get a look at 'im?",
+    "hyp": "Did you see him, ma'am?",
+    "task": "PG"
+  },
+  {
+    "id": 170,
+    "src": "That new project manager is just the one to <define> ramrod </define> this through to completion .",
+    "tgt": "(transitive) To force.",
+    "hyp": "(transitive, idiomatic) To push (something) through with great effort.",
+    "task": "DM"
+  },
+  {
+    "id": 302,
+    "src": "Most of the right temporal bone is well - preserved , with the exception of much of the zygoma and the upper edge of the temporal <define> squame </define> ( Plate 8) .",
+    "tgt": "(anatomy) A bony plate.",
+    "hyp": "(anatomy) The uppermost part of the temporal bone.",
+    "task": "DM"
+  },
+  {
+    "id": 1981,
+    "src": "I'm gonna need the keys to your car.",
+    "tgt": "I need your car keys.",
+    "hyp": "I need the keys to your car.",
+    "task": "PG"
+  },
+  {
+    "id": 1054,
+    "src": "Том промыл за ушами.",
+    "tgt": "Tom washed behind his ears.",
+    "hyp": "Tom washed his ears.",
+    "task": "MT"
+  },
+  {
+    "id": 1795,
+    "src": "It is commonly supposed that they communicated by sounds and tentacular <define> gesticulations </define> ; this is asserted , for instance , in the able but hastily compiled pamphlet ( written evidently by someone not an eye - witness of Martian actions ) to which I have already alluded , and which , so far , has been the chief source of information concerning them .",
+    "tgt": "The act of gesticulating, or making gestures to aid expression of thoughts, sentiments or passion.",
+    "hyp": "(countable, uncountable) The act of gesturing.",
+    "task": "DM"
+  },
+  {
+    "id": 554,
+    "src": "Без тебя Том не смог бы этого сделать.",
+    "tgt": "Tom couldn't have done it without you.",
+    "hyp": "Without you, Tom couldn't have done that.",
+    "task": "MT"
+  },
+  {
+    "id": 2,
+    "src": "Еды будет полно.",
+    "tgt": "There will be plenty of food.",
+    "hyp": "The food will be full.",
+    "task": "MT"
+  },
+  {
+    "id": 1499,
+    "src": "Our <define> savedness </define> is not our privilege but our responsibility . To reduce the scope of the saving work of God , to say that Christ died \" to save me , \" is to say far too little , and thus to distort the gospel .",
+    "tgt": "(Christianity) The quality of being saved, or rescued from the consequences of sin.",
+    "hyp": "The state or condition of being saved.",
+    "task": "DM"
+  },
+  {
+    "id": 2414,
+    "src": "The two steps in the gluing of matter — quarks into nucleons , and nucleons into nuclei — remain mysterious , and both will be investigated at cebaf . A series of experiments on hadronic excitations will probe the consistent quark model ; others will look for <define> gluonic </define> states or for strange quarks inside the proton or neutron .",
+    "tgt": "(physics) Of, pertaining to, or mediated by gluons.",
+    "hyp": "(physics) Of or pertaining to gluons.",
+    "task": "DM"
+  },
+  {
+    "id": 1706,
+    "src": "Каким химическим знаком обозначается бромистоводородная кислота?",
+    "tgt": "What's the chemical symbol for hydrobromic acid?",
+    "hyp": "What chemical sign is bromystohydrogen acid?",
+    "task": "MT"
+  },
+  {
+    "id": 979,
+    "src": "Вас никто не гонит.",
+    "tgt": "No one's forcing you to leave.",
+    "hyp": "No one's chasing you.",
+    "task": "MT"
+  },
+  {
+    "id": 176,
+    "src": "Ему уже за семьдесят.",
+    "tgt": "He's already over seventy.",
+    "hyp": "He's already 70.",
+    "task": "MT"
+  },
+  {
+    "id": 2290,
+    "src": "It wouldn't be a good idea right now.",
+    "tgt": "This is a bad time.",
+    "hyp": "Might be a bad idea.",
+    "task": "PG"
+  },
+  {
+    "id": 1877,
+    "src": "\" He looked <define> Biafran </define> , he looked HIV - positive , \" Suzanne said , \" Contrary to what the doctors were worried about , I believe those kids were keeping him alive . \"",
+    "tgt": "(derogatory) Extremely skinny.",
+    "hyp": "Of or pertaining to Biafra.",
+    "task": "DM"
+  },
+  {
+    "id": 69,
+    "src": "На сколько врач тебе дал освобождение?",
+    "tgt": "How long did the doctor sign you off school for?",
+    "hyp": "How much did the doctor give you your release?",
+    "task": "MT"
+  },
+  {
+    "id": 2130,
+    "src": "Я чую скунса.",
+    "tgt": "I smell a skunk.",
+    "hyp": "I smell a bitch.",
+    "task": "MT"
+  },
+  {
+    "id": 2784,
+    "src": "Из какого вы подразделения?",
+    "tgt": "What division are you from?",
+    "hyp": "What kind of unit are you from?",
+    "task": "MT"
+  },
+  {
+    "id": 2802,
+    "src": "[ ... ] 37905 hauls the 1,400 - tonne 0730 Mossend - Margam <define> upgrade </define> from Shrewsbury , mainly at 1 - in-100 , through Church Stretton at around 25 mph on May 13 1989 .",
+    "tgt": "Up a slope or grade.",
+    "hyp": "(rail, UK, Australia, New Zealand, South Africa) A freight train.",
+    "task": "DM"
+  },
+  {
+    "id": 109,
+    "src": "Рассказывать нечего.",
+    "tgt": "There's nothing to tell.",
+    "hyp": "Tell me something.",
+    "task": "MT"
+  },
+  {
+    "id": 2570,
+    "src": "And that's not going to happen.",
+    "tgt": "That ain't gonna happen.",
+    "hyp": "And that's hardly happening.",
+    "task": "PG"
+  },
+  {
+    "id": 1214,
+    "src": "The complexity of postcolonial theories of identity may be understood in terms of the spati - temporal location of identity as an <define> unrecurable </define> and irreversible discursive and material artifact located in the ever - unfolding temporal “ beyond ” and in aesthetic and performative terms as hybrid or syncretic identities ( Anzaldua , 1987 ; Bhabha , 1994 ; Hall , 1990 ; Spivak , 1985 ) . The notion of an unrecurable identity is articulated by Spivak through the temporal trope “ always , already . ”",
+    "tgt": "Not recurable.",
+    "hyp": "Not able to be retracted.",
+    "task": "DM"
+  },
+  {
+    "id": 2528,
+    "src": "Liu Pin - yen was named as the number one rightist on the China Youth Daily and in 1958 he was sent to <define> Pingshun </define> County in Shansi Province for labor reform .",
+    "tgt": "A county of Changzhi, Shanxi, China.",
+    "hyp": "A county of Lienchiang, Shansi, China.",
+    "task": "DM"
+  },
+  {
+    "id": 2987,
+    "src": "I'll get my things.",
+    "tgt": "Let me just get my stuff.",
+    "hyp": "I'll get my trinkets.",
+    "task": "PG"
+  },
+  {
+    "id": 2193,
+    "src": "Instead , what will ultimately replace today ’s dollar - centric international monetary and financial system is a <define> tripolar </define> system organized around the dollar , the euro , and the Chinese renminbi .",
+    "tgt": "Having or involving three centers of military, economic or political power.",
+    "hyp": "(economics, politics) Pertaining to a system of international monetary and financial exchange in which a single currency is used as a medium of exchange for other currencies.",
+    "task": "DM"
+  },
+  {
+    "id": 355,
+    "src": "The defect in VdCYC8 clearly compromised wild type levels of <define> microsclerotial </define> formation , and we speculate that defect directly or indirectly affects virulence in V.",
+    "tgt": "Relating to microsclerotia",
+    "hyp": "Of or pertaining to microsclerotia.",
+    "task": "DM"
+  },
+  {
+    "id": 1614,
+    "src": "Давайте ближе к делу.",
+    "tgt": "Let's get to the point.",
+    "hyp": "Let's get closer to business.",
+    "task": "MT"
+  },
+  {
+    "id": 1927,
+    "src": "Stop moving or I will shoot you.",
+    "tgt": "Stop or I'm gonna shoot.",
+    "hyp": "Freeze or I shoot you",
+    "task": "PG"
+  },
+  {
+    "id": 566,
+    "src": "Don't forget the rules.",
+    "tgt": "Just remember the rules.",
+    "hyp": "Don 't forget the rules of engagement.",
+    "task": "PG"
+  },
+  {
+    "id": 2181,
+    "src": "The <define> zelotic </define> opposition to the Roman government was in reality directed against the emperor , whose personal representatives the procurators were . Some zelotic leaders claimed to have messianic importance , which made the revolutionary attitude of these people appear still more serious .",
+    "tgt": "Characteristic of zealots, especially those that were part of rebellious movements in biblical times.",
+    "hyp": "Of, pertaining to, or characteristic of a zelotic person.",
+    "task": "DM"
+  },
+  {
+    "id": 1718,
+    "src": "Некоторые убеждены, что их защищает ангел-хранитель.",
+    "tgt": "Some people are convinced that they are protected by a guardian angel.",
+    "hyp": "Some are convinced that they protect the angel-guard.",
+    "task": "MT"
+  },
+  {
+    "id": 1572,
+    "src": "Ешь какой нравится.",
+    "tgt": "Eat whichever one you like.",
+    "hyp": "Eat something you like.",
+    "task": "MT"
+  },
+  {
+    "id": 1897,
+    "src": "He gives me the creeps.",
+    "tgt": "Uh, he scares me.",
+    "hyp": "He creeps me out.",
+    "task": "PG"
+  },
+  {
+    "id": 38,
+    "src": "Suggest a dinner - pill or a seidlitz powder , and his face is convulsed with a fanatical <define> pharmacophobia </define> ! His soul abhors the doing of such profane violence to the processes of nature !",
+    "tgt": "The irrational fear or avoidance of a medicine, or of medicines in general.",
+    "hyp": "The fear or dislike of drugs.",
+    "task": "DM"
+  },
+  {
+    "id": 2624,
+    "src": "Откуда он у неё?",
+    "tgt": "Where did she get it?",
+    "hyp": "Where did she come from?",
+    "task": "MT"
+  },
+  {
+    "id": 166,
+    "src": "Чем мы так разозлили Тома?",
+    "tgt": "What did we do that made Tom so angry?",
+    "hyp": "Why did we make Tom so angry?",
+    "task": "MT"
+  },
+  {
+    "id": 2895,
+    "src": "It seemed that being free from GS was a major factor in keeping well and now I was also discovering that <define> geopsychic </define> stress was also a factor to consider .",
+    "tgt": "Pertaining to the emotional or mental qualities or influence of a location.",
+    "hyp": "Of or pertaining to geopsychology.",
+    "task": "DM"
+  },
+  {
+    "id": 64,
+    "src": "The wooden bench was <define> layered up </define> in several coats of paint , which had now started to peel .",
+    "tgt": "(transitive) To stack upwards in layers; to overlay repeatedly.",
+    "hyp": "(transitive) To cover with layers.",
+    "task": "DM"
+  },
+  {
+    "id": 2349,
+    "src": "Look, give me a call.",
+    "tgt": "You need to call me.",
+    "hyp": "Look, give me a call, okay?",
+    "task": "PG"
+  },
+  {
+    "id": 1756,
+    "src": "Что делать в случае пожара?",
+    "tgt": "What should we do in the event of a fire?",
+    "hyp": "What to do in case of fire?",
+    "task": "MT"
+  },
+  {
+    "id": 1543,
+    "src": "Том никогда не пропускал школу.",
+    "tgt": "Tom has never been absent from school.",
+    "hyp": "Tom never missed school.",
+    "task": "MT"
+  },
+  {
+    "id": 493,
+    "src": "Фома удрал вместе с деньгами.",
+    "tgt": "Tom got away with the money.",
+    "hyp": "Foma hit me with the money.",
+    "task": "MT"
+  },
+  {
+    "id": 1683,
+    "src": "<define> harzburgitic </define> garnets",
+    "tgt": "(mineralogy) Containing or relating to harzburgite.",
+    "hyp": "Of or pertaining to harzburg.",
+    "task": "DM"
+  },
+  {
+    "id": 2619,
+    "src": "У лягушек нет шеи.",
+    "tgt": "Frogs have no neck.",
+    "hyp": "The frogs don't have a neck.",
+    "task": "MT"
+  },
+  {
+    "id": 2955,
+    "src": "While Indian English may not have a uniform standard form throughout the country , this in itself is not an <define> insuperable </define> obstacle for lexicography .",
+    "tgt": "Impossible to achieve or overcome or be negotiated.",
+    "hyp": "Not able to be overcome.",
+    "task": "DM"
+  },
+  {
+    "id": 494,
+    "src": "Я починил для тебя дом.",
+    "tgt": "I fixed the house because of you.",
+    "hyp": "I started home for you.",
+    "task": "MT"
+  },
+  {
+    "id": 1362,
+    "src": "Still unidentified at this point.",
+    "tgt": "We don't know yet.",
+    "hyp": "Still unknown at this point",
+    "task": "PG"
+  },
+  {
+    "id": 2594,
+    "src": "I gotta hit the head.",
+    "tgt": "I need to use bathroom.",
+    "hyp": "I got to hit the head.",
+    "task": "PG"
+  },
+  {
+    "id": 1421,
+    "src": "Том хочет всем нравиться.",
+    "tgt": "Tom wants everyone to like him.",
+    "hyp": "Tom wants to love everyone.",
+    "task": "MT"
+  },
+  {
+    "id": 1426,
+    "src": "У Тома никогда не было постоянной работы.",
+    "tgt": "Tom has never had a regular job.",
+    "hyp": "Tom never had a full time job.",
+    "task": "MT"
+  }
+]
