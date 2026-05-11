@@ -1,4 +1,4 @@
-## Kiểm tra độ phân bổ Not Hallucination và Hallucination trong tập dữ liệu theo task
+## Kiểm tra mức độ phân bổ Not Hallucination và Hallucination trong tập dữ liệu theo task
 
 import argparse
 import json
